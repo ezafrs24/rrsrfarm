@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /private/
+Disallow: /tmp/
+Disallow: /test/
+
+Sitemap: https://rrsrfarm.com/sitemap.xml

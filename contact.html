@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kontak — RR&SR FARM</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand"><img src="assets/logo-placeholder.png" alt="RR&SR FARM" class="logo" /><span class="brand-text">RR&SR FARM</span></a>
+      <nav class="nav" id="mainNav">
+        <a href="index.html">Beranda</a>
+        <a href="about.html">Tentang</a>
+        <a href="products.html">Produk</a>
+        <a href="gallery.html">Galeri</a>
+        <a href="blog.html">Edukasi</a>
+        <a href="contact.html" class="active btn-outline">Kontak</a>
+      </nav>
+      <button id="navToggle" class="nav-toggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container"><h1>Kontak Kami</h1><p>Isi form atau hubungi langsung lewat WhatsApp.</p></div>
+    </section>
+
+    <section class="container contact-grid">
+      <div class="contact-form">
+        <form id="contactForm" onsubmit="return handleContact(event)">
+          <label>Nama<span class="req">*</span><input type="text" id="name" required /></label>
+          <label>Email<input type="email" id="email" /></label>
+          <label>Nomor WA / Telp<input type="tel" id="phone" /></label>
+          <label>Pesan<span class="req">*</span><textarea id="message" rows="6" required></textarea></label>
+          <div class="form-actions">
+            <button type="submit" class="btn-primary">Kirim Pesan</button>
+            <a href="https://wa.me/6281234567890" target="_blank" rel="noopener" class="btn-whatsapp">Chat WhatsApp</a>
+          </div>
+          <p class="form-note">* Kami menjaga privasi data pribadi. Form ini hanya untuk keperluan kontak.</p>
+        </form>
+      </div>
+
+      <aside class="contact-info">
+        <h3>Alamat & Kontak</h3>
+        <p>Desa Pamoyanan, Kecamatan Kadipaten, Kabupaten Tasikmalaya, Jawa Barat</p>
+        <p>WA: <a href="https://wa.me/6281234567890">+62 812-3456-7890</a></p>
+        <p>Email: <a href="mailto:info@rrsrfarm.example">info@rrsrfarm.example</a></p>
+
+        <h3>Lokasi</h3>
+        <!-- Ganti src dengan embed Google Maps jika sudah ada alamat -->
+        <div class="map-placeholder">[Google Maps embed / lokasi akan ditempatkan di sini]</div>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><h4>RR&SR FARM</h4><p>Desa Pamoyanan — Tasikmalaya</p></div>
+      <div><h4>Menu</h4><ul><li><a href="index.html">Beranda</a></li><li><a href="about.html">Tentang</a></li></ul></div>
+      <div><h4>Kontak</h4><p>WA: <a href="https://wa.me/6281234567890">+62 812-3456-7890</a></p></div>
+    </div>
+    <div class="copyright">
+      <div class="container">© <span id="year-6"></span> RR&SR FARM</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
